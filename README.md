@@ -1,0 +1,1 @@
+This program's primary job is to clean up a messy folder by automatically moving files into appropriate, categorized subfolders based on their file extension (e.g., placing all .jpg and .png files into a 2_Images folder).
